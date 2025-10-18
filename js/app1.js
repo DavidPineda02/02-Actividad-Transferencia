@@ -8,3 +8,20 @@
 // Requerimiento:
 // • Usa constantes para los costos y la cantidad de personas.
 // • Usa variables para el total, el aporte individual y el sobrante.
+
+const transporte = 120000;
+const alojamiento = 200000;
+const alimentacion = 150000;
+const personas = 4;
+const aportePersn = 130000;
+
+let totalGastos = transporte + alojamiento + alimentacion;
+let gastoIndiv = totalGastos / personas;
+let sobrante = aportePersn - gastoIndiv;
+
+console.log(`Gasto total del viaje: $${totalGastos}`);
+console.log(`Cada persona debe pagar: $${gastoIndiv}`);
+console.log(`Sobrante por persona: $${sobrante}`);
+alert(`Gasto total del viaje: $${totalGastos}`);
+alert(`Cada persona debe pagar: $${gastoIndiv}`);
+alert(`Sobrante por persona: $${sobrante}`);
